@@ -1,0 +1,5 @@
+C:/Users/ben/Projects/yoga/java/CMakeFiles/yoga.dir
+C:/Users/ben/Projects/yoga/java/CMakeFiles/ALL_BUILD.dir
+C:/Users/ben/Projects/yoga/java/CMakeFiles/ZERO_CHECK.dir
+C:/Users/ben/Projects/yoga/java/yoga/CMakeFiles/yogacore.dir
+C:/Users/ben/Projects/yoga/java/yoga/CMakeFiles/ALL_BUILD.dir

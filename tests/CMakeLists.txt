@@ -8,6 +8,11 @@ cmake_minimum_required(VERSION 3.13...3.26)
 project(tests)
 set(CMAKE_VERBOSE_MAKEFILE on)
 
+# Disable unreachable code warnings
+if(MSVC)
+  add_compile_options(/wd4702)
+endif()
+
 include(FetchContent)
 include(GoogleTest)
 

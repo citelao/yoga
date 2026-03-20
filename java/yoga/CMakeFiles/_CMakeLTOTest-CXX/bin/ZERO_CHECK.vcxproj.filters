@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\ben\Projects\yoga\java\yoga\CMakeFiles\_CMakeLTOTest-CXX\bin\CMakeFiles\560b1c530d521cb5f66ea96fa79a38c8\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{A7D72AFA-4CC2-3D87-9FEE-E2AFE6B6AE84}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
